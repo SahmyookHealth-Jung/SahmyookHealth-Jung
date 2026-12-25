@@ -23,15 +23,17 @@
 - **검진센터 B2B SaaS 구조**: 데이터 설정 파일 1개로 신규 센터 온보딩(Java 코드 변경 0줄), 센터별 일일 LLM 예산 통제, OpenAPI 3.1 계약 테스트
 - **측정 기반 엔지니어링**: 설계 결정 기록(ADR) 18건 · 평가 실행 99회 · SQL Guard AST 검사 전환
 
-### [toyak](https://github.com/SahmyookHealth-Jung/toyak) — 맞춤형 영양제 D2C 구독 · MarTech & CRM 자동화 랩
-> **Live Demo**: https://toyak.vercel.app · **Growth Lab(운영 콘솔)**: https://toyak.vercel.app/admin
+### [toyak](https://github.com/SahmyookHealth-Jung/toyak) — 맞춤형 영양제 D2C 구독 · MarTech · CRM 자동화 · CSM Health Score
+> **Live Demo**: https://toyak.vercel.app · **Growth Lab(운영 콘솔)**: https://toyak.vercel.app/admin · **CSM 대시보드**: https://toyak.vercel.app/csm · [프로젝트 사례](https://github.com/SahmyookHealth-Jung/toyak/blob/main/docs/portfolio/case-studies.md)
 
-30초 건강 설문으로 영양제를 추천하고 정기구독으로 이어지는 D2C 데모입니다. 쇼핑몰 자체보다 **이벤트 설계 → 데이터 수집 → 트래킹 QA → CRM 자동화**가 한 서비스 안에서 어떻게 연결되는지 보여주기 위해 만들었습니다.
+2024년 투약 관리 앱 ToYak의 기획을 영양제 큐레이션 커머스로 발전시킨 D2C 데모입니다. 쇼핑몰 자체보다 **이벤트 설계 → 데이터 수집 → 트래킹 QA → CRM 자동화 → 고객사 관리**가 한 서비스 안에서 어떻게 연결되는지 보여주기 위해 만들었습니다.
 
 - **Event Taxonomy 16종 통합 설계**: 탐색·설문(3), 커머스(6), 구독·리텐션(5), CRM(2) 이벤트를 단일 트래커(`tracker.ts`)에서 `GTM(dataLayer)` · `GA4` · `Amplitude` · `Supabase`로 동시 전송
 - **CRM 자동화 시나리오 3종**: 설문 후 미구매 넛지, 장바구니 이탈 60초 A/B(유저 ID 해시 50:50 · 쿠폰 vs 무료배송), 구독 해지 방어(사유별 일시정지/20% 할인 제안 · 고LTV 해지 Webhook 알림)
 - **트래킹 QA 검증기 & 실전 트러블슈팅**: 중복 발화·금액 타입 오류·필수 속성 누락 의도적 버그 3종 실시간 탐지, 개발 중 배송비 누락·60일 주기 MRR 2배 집계 등 실제 데이터 정합성 이슈 4건 수정
-- **구현 스택**: Next.js 16 (TypeScript) · GTM / GA4 · Amplitude · Supabase (PostgreSQL · RLS) · Vercel *(포트폴리오용 데모 · 실제 결제/트래픽 미포함)*
+- **GA4 구매 데이터 누락 해결**: 이벤트 이름만 전송되고 금액이 빠진 원인을 GTM에서 찾아 이벤트 속성 **0 → 36개** 연결, 테스트 주문 33,150원이 GA4에 같은 금액으로 들어온 것까지 확인
+- **CSM Health Score**: 가상 고객사 50곳을 SQL로 점수화하고, 평균에 가려지는 위험(장기 미납·갱신 직전 사용 감소)을 규칙으로 분리해 **점수만으로는 놓칠 5곳**을 우선 대응 대상으로 선별, 분기 리뷰(QBR) 자료 2종 작성
+- **구현 스택**: Next.js 16 (TypeScript) · GTM / GA4 · Amplitude · Supabase (PostgreSQL · RLS) · Vercel *(포트폴리오용 데모 · 실제 결제/트래픽 미포함 · 고객사는 가상 데이터)*
 
 ---
 
