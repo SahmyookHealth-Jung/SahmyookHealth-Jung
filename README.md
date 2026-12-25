@@ -10,7 +10,7 @@
 
 ---
 
-## Featured Project
+## Featured Projects
 
 ### [checkup-ai](https://github.com/SahmyookHealth-Jung/checkup-ai) — 건강검진 결과 해설 · 검진센터 B2B SaaS
 > **Live Demo**: https://checkup-ai-pp8r.onrender.com *(평일 07\~19시 즉시 접속 · 시연 영상은 저장소 README 참조)*
@@ -22,6 +22,16 @@
 - **후속 질문 근거 인용 86%** (88/102, 구현을 보지 않은 세션이 작성한 블라인드 문항)
 - **검진센터 B2B SaaS 구조**: 데이터 설정 파일 1개로 신규 센터 온보딩(Java 코드 변경 0줄), 센터별 일일 LLM 예산 통제, OpenAPI 3.1 계약 테스트
 - **측정 기반 엔지니어링**: 설계 결정 기록(ADR) 18건 · 평가 실행 99회 · SQL Guard AST 검사 전환
+
+### [toyak](https://github.com/SahmyookHealth-Jung/toyak) — 맞춤형 영양제 D2C 구독 · MarTech & CRM 자동화 랩
+> **Live Demo**: https://toyak.vercel.app · **Growth Lab(운영 콘솔)**: https://toyak.vercel.app/admin
+
+30초 건강 설문으로 영양제를 추천하고 정기구독으로 이어지는 D2C 데모입니다. 쇼핑몰 자체보다 **이벤트 설계 → 데이터 수집 → 트래킹 QA → CRM 자동화**가 한 서비스 안에서 어떻게 연결되는지 보여주기 위해 만들었습니다.
+
+- **Event Taxonomy 16종 통합 설계**: 탐색·설문(3), 커머스(6), 구독·리텐션(5), CRM(2) 이벤트를 단일 트래커(	racker.ts)에서 GTM(dataLayer) · GA4 · Amplitude · Supabase로 동시 전송
+- **CRM 자동화 시나리오 3종**: 설문 후 미구매 넛지, 장바구니 이탈 60초 A/B(유저 ID 해시 50:50 · 쿠폰 vs 무료배송), 구독 해지 방어(사유별 일시정지/20% 할인 제안 · 고LTV 해지 Webhook 알림)
+- **트래킹 QA 검증기 & 실전 트러블슈팅**: 중복 발화·금액 타입 오류·필수 속성 누락 의도적 버그 3종 실시간 탐지, 개발 중 배송비 누락·60일 주기 MRR 2배 집계 등 실제 데이터 정합성 이슈 4건 수정
+- **구현 스택**: Next.js 16 (TypeScript) · GTM / GA4 · Amplitude · Supabase (PostgreSQL · RLS) · Vercel *(포트폴리오용 데모 · 실제 결제/트래픽 미포함)*
 
 ---
 
