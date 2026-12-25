@@ -2,7 +2,7 @@
 
 쓰는 사람의 입장에서 불편을 가까이서 찾고, 막히는 지점을 직접 확인해 말로만 끝나지 않는 해결책으로 현장에 정착시킵니다.
 
-- **관심 영역**: 의료·건강검진 도메인 · B2B SaaS · LLM 가드레일/평가(Eval) · 데이터 정합성 검증
+- **관심 영역**: B2B SaaS 도입·정착 · 디지털 헬스케어 · AI 서비스 현장 적용 · 현업 업무 개선
 - **주요 스택**: Java (Spring Boot · Spring AI) · C# (.NET 8 · WinForms) · Oracle / PostgreSQL (pgvector) · Docker · Python (평가 스크립트)
 - **AI 워크플로우**: Claude Code · Gemini (Antigravity) · ChatGPT (Codex) · Cursor · Obsidian MCP
 - **자격**: 정보처리기사 (2026.12) · 정보처리산업기사 · ADsP
