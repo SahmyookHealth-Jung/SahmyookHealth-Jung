@@ -1,6 +1,6 @@
 # 정승우 (SEUNGWOO JEONG)
 
-현업의 복잡한 업무 흐름을 구조화하고, 데이터와 측정으로 검증해 제품·서비스로 연결하는 엔지니어입니다.
+쓰는 사람의 입장에서 막히는 지점을 직접 확인하고, 차근차근 설명하고 고쳐나가며 말로만 끝나지 않는 해결로 정착시킵니다.
 
 - **관심 영역**: 의료·건강검진 도메인 · B2B SaaS · LLM 가드레일/평가(Eval) · 데이터 정합성 검증
 - **주요 스택**: Java (Spring Boot · Spring AI) · C# (.NET 8 · WinForms) · Oracle / PostgreSQL (pgvector) · Docker · Python (평가 스크립트)
